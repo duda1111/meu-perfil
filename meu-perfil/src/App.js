@@ -13,6 +13,7 @@ export default function App () {
       <Navbar/>
       <Home/>
       <Escolaridade/>
+      <Perfil/>
       <Cursos/>
       <Footer/>
     </div>
